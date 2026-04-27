@@ -1,9 +1,12 @@
 import "./App.css";
+import Header from "./components/Header";
+import Product from "./components/Product";
 
 function App() {
   return (
     <>
-      <h1>redux Toolkit</h1>
+      <Header />
+      <Product />
     </>
   );
 }
