@@ -51,3 +51,10 @@
 .btn:hover{
     background:#0056b3;
 }
+.remove-btn{
+    background-color: rgb(195, 59, 59);
+    margin-left: 2px;
+}
+.remove-btn:hover{
+    background-color: rgb(168, 31, 31);
+}

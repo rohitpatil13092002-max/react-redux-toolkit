@@ -1,9 +1,10 @@
 import React from "react";
 import "./product.css";
 import { useDispatch } from "react-redux";
-import { addItem } from "../app/slice";
+import { addItem, removeItem } from "../app/slice";
 const Product = () => {
   const dispatch = useDispatch();
+
   return (
     <div>
       <div className="product-card">
@@ -18,6 +19,12 @@ const Product = () => {
         </p>
         <button className="btn" onClick={() => dispatch(addItem(1))}>
           Add to Cart
+        </button>
+        <button
+          className="remove-btn btn"
+          onClick={() => dispatch(removeItem(1))}
+        >
+          Remove Cart
         </button>
       </div>
     </div>

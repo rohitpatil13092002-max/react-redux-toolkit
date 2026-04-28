@@ -50,3 +50,8 @@ nav ul li a{
     border-radius:50%;
 }
 
+.clareCard{
+    display: flex;
+    gap: 10px;
+    
+}
