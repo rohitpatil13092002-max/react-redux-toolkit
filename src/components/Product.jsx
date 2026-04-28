@@ -1,6 +1,9 @@
 import React from "react";
 import "./product.css";
+import { useDispatch } from "react-redux";
+import { addItem } from "../app/slice";
 const Product = () => {
+  const dispatch = useDispatch();
   return (
     <div>
       <div className="product-card">
@@ -13,7 +16,9 @@ const Product = () => {
         <p className="product-desc">
           Stylish smartwatch with heart rate monitor and fitness tracking.
         </p>
-        <button className="btn">Add to Cart</button>
+        <button className="btn" onClick={() => dispatch(addItem(1))}>
+          Add to Cart
+        </button>
       </div>
     </div>
   );
