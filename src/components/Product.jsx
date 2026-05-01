@@ -1,9 +1,18 @@
-import React from "react";
+import React, { useEffect } from "react";
 import "./product.css";
 import { useDispatch } from "react-redux";
 import { addItem, removeItem } from "../app/slice";
+import { fetchProducts } from "../app/productSlice";
+import { useSelector } from "react-redux";
 const Product = () => {
   const dispatch = useDispatch();
+
+  const state = useSelector((state) => state);
+  console.log(state);
+
+  useEffect(() => {
+    dispatch(fetchProducts());
+  }, [dispatch]);
 
   return (
     <div>
